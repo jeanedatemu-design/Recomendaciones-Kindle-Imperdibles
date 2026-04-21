@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guías para Latinos en EE.UU. — Amazon Kindle</title>
+<meta name="description" content="Guías completas en español para latinos en Estados Unidos. LLC, derechos del inmigrante y crédito americano. Sin SSN. En Amazon Kindle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0A0C09;
+  --bg2: #111410;
+  --bg3: #181C14;
+  --ink: #F0EDE6;
+  --ink2: #B8B4AB;
+  --ink3: #6A6860;
+  --amber: #C47A2A;
+  --amber2: #E8A040;
+  --amber3: #F5C060;
+  --green: #1A5E3A;
+  --green2: #22A050;
+  --green3: #00C060;
+  --red: #C1440E;
+  --gold: #D4AF37;
+  --gold2: #F0C040;
+  --border: rgba(240,237,230,.08);
+  --border2: rgba(240,237,230,.14);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ── GRAIN OVERLAY ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+  opacity: .025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 160px;
+}
+
+/* ── HEADER ── */
+header {
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: rgba(10,12,9,.92);
+  backdrop-filter: blur(12px);
+  z-index: 50;
+}
+.logo {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--amber2);
+}
+.header-cta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  background: transparent;
+  border: 1px solid var(--amber);
+  color: var(--amber2);
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all .2s;
+}
+.header-cta:hover { background: var(--amber); color: var(--bg); }
+
+/* ── HERO ── */
+.hero {
+  padding: 100px 24px 80px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+.hero-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--amber2);
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.hero-eyebrow::before,
+.hero-eyebrow::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: var(--amber);
+  opacity: .5;
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 7vw, 72px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -1px;
+  margin-bottom: 24px;
+  color: var(--ink);
+}
+.hero h1 em {
+  font-style: italic;
+  color: var(--amber2);
+}
+.hero-sub {
+  font-size: 18px;
+  color: var(--ink2);
+  max-width: 560px;
+  margin: 0 auto 40px;
+  line-height: 1.7;
+  font-weight: 300;
+}
+.hero-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 56px;
+}
+.pill {
+  padding: 6px 16px;
+  border: 1px solid var(--border2);
+  font-size: 13px;
+  color: var(--ink2);
+  font-family: 'DM Mono', monospace;
+  letter-spacing: 1px;
+}
+.pill .dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.pill-g .dot { background: var(--green3); }
+.pill-a .dot { background: var(--amber2); }
+.pill-r .dot { background: var(--red); }
+
+/* ── DIVIDER ── */
+.divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border2), transparent);
+  margin: 0 auto;
+}
+
+/* ── BOOKS SECTION ── */
+.books {
+  padding: 80px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.books-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+.section-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--ink3);
+  margin-bottom: 16px;
+}
+.books-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(26px, 4vw, 40px);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2px;
+}
+
+.book-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  transition: border-color .3s;
+  position: relative;
+  overflow: hidden;
+}
+.book-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  opacity: 0;
+  transition: opacity .3s;
+}
+.book-card.amber::before { background: linear-gradient(90deg, transparent, var(--amber2), transparent); }
+.book-card.green::before { background: linear-gradient(90deg, transparent, var(--green3), transparent); }
+.book-card.red::before   { background: linear-gradient(90deg, transparent, var(--red), transparent); }
+.book-card:hover { border-color: var(--border2); }
+.book-card:hover::before { opacity: 1; }
+
+/* Book cover mockup */
+.book-cover {
+  width: 120px;
+  height: 170px;
+  margin: 0 auto 32px;
+  position: relative;
+  flex-shrink: 0;
+}
+.cover-spine {
+  position: absolute;
+  left: 0; top: 4px; bottom: 4px;
+  width: 14px;
+  background: rgba(0,0,0,.6);
+  transform-origin: right;
+}
+.cover-face {
+  position: absolute;
+  left: 14px; right: 0; top: 0; bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 14px 12px 12px;
+  overflow: hidden;
+}
+.cover-face.amber-bg {
+  background: linear-gradient(155deg, #100B00 0%, #080600 60%, #050400 100%);
+}
+.cover-face.green-bg {
+  background: linear-gradient(155deg, #060C04 0%, #040806 60%, #020503 100%);
+}
+.cover-face.red-bg {
+  background: linear-gradient(155deg, #100205 0%, #080104 60%, #050102 100%);
+}
+.cover-light-amber {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 15% -10%, rgba(212,175,55,.25) 0%, transparent 60%);
+  pointer-events: none;
+}
+.cover-light-green {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 85% -10%, rgba(0,192,96,.2) 0%, transparent 60%);
+  pointer-events: none;
+}
+.cover-light-red {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(193,68,14,.3) 0%, transparent 60%);
+  pointer-events: none;
+}
+.cover-tag {
+  font-size: 5px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-family: 'DM Mono', monospace;
+  padding: 2px 5px;
+  border: .5px solid rgba(255,255,255,.15);
+  color: rgba(255,255,255,.4);
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  align-self: flex-start;
+}
+.cover-title-block {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+}
+.cover-sub-word {
+  font-size: 7px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family: 'DM Mono', monospace;
+  margin-bottom: 1px;
+  opacity: .4;
+}
+.cover-hero-word {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 900;
+  line-height: .9;
+  letter-spacing: -1px;
+}
+.cover-hero-word.gold-text {
+  background: linear-gradient(160deg, #fff 0%, #F5C060 40%, #E8A040 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.cover-hero-word.green-text {
+  background: linear-gradient(160deg, #fff 0%, #80E8B0 40%, #00C060 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.cover-hero-word.red-text {
+  background: linear-gradient(160deg, #fff 0%, #F0A080 40%, #E05030 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.cover-accent-line {
+  font-size: 6px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-family: 'DM Mono', monospace;
+  margin-top: 3px;
+  opacity: .5;
+}
+.cover-bottom-strip {
+  height: 2px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  align-self: flex-end;
+}
+.cover-bottom-strip.amber { background: linear-gradient(90deg, transparent, var(--amber2), transparent); }
+.cover-bottom-strip.green { background: linear-gradient(90deg, transparent, var(--green3), transparent); }
+.cover-bottom-strip.red   { background: linear-gradient(90deg, transparent, var(--red), transparent); }
+
+/* Card content */
+.book-number {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.book-number.amber { color: var(--amber); }
+.book-number.green { color: var(--green3); }
+.book-number.red   { color: var(--red); }
+
+.book-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+.book-desc {
+  font-size: 13px;
+  color: var(--ink3);
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+.bullets {
+  list-style: none;
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.bullets li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--ink2);
+  line-height: 1.5;
+}
+.bullet-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+.bullet-icon.amber { background: rgba(196,122,42,.15); color: var(--amber2); font-size: 10px; }
+.bullet-icon.green { background: rgba(0,192,96,.12); color: var(--green3); font-size: 10px; }
+.bullet-icon.red   { background: rgba(193,68,14,.12); color: var(--red); font-size: 10px; }
+
+.btn-kindle {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  text-align: center;
+  text-decoration: none;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: all .2s;
+  position: relative;
+  overflow: hidden;
+  margin-top: auto;
+}
+.btn-kindle.amber {
+  background: var(--amber);
+  color: var(--bg);
+}
+.btn-kindle.amber:hover { background: var(--amber2); }
+.btn-kindle.green {
+  background: var(--green2);
+  color: var(--bg);
+}
+.btn-kindle.green:hover { background: var(--green3); }
+.btn-kindle.red {
+  background: var(--red);
+  color: #fff;
+}
+.btn-kindle.red:hover { background: #d45020; }
+.btn-kindle .btn-sub {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  opacity: .7;
+  margin-top: 3px;
+}
+
+/* ── TRUST BAR ── */
+.trust {
+  padding: 48px 24px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg2);
+}
+.trust-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 32px;
+  text-align: center;
+}
+.trust-item .trust-val {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--amber2);
+  display: block;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.trust-item .trust-lbl {
+  font-size: 12px;
+  color: var(--ink3);
+  letter-spacing: 1px;
+}
+
+/* ── GUARANTEE ── */
+.guarantee {
+  padding: 80px 24px;
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+}
+.guarantee h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(22px, 4vw, 36px);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+.guarantee p {
+  font-size: 15px;
+  color: var(--ink2);
+  line-height: 1.75;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+.guarantee-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.gbadge {
+  padding: 8px 16px;
+  border: 1px solid var(--border2);
+  font-size: 12px;
+  color: var(--ink2);
+  font-family: 'DM Mono', monospace;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.gbadge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green3);
+  flex-shrink: 0;
+}
+
+/* ── FOOTER ── */
+footer {
+  padding: 32px 24px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+footer p {
+  font-size: 12px;
+  color: var(--ink3);
+  font-family: 'DM Mono', monospace;
+  letter-spacing: 1px;
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.hero-eyebrow { animation: fadeUp .6s ease both; }
+.hero h1      { animation: fadeUp .6s .12s ease both; }
+.hero-sub     { animation: fadeUp .6s .22s ease both; }
+.hero-pills   { animation: fadeUp .6s .32s ease both; }
+.book-card:nth-child(1) { animation: fadeUp .5s .1s ease both; }
+.book-card:nth-child(2) { animation: fadeUp .5s .2s ease both; }
+.book-card:nth-child(3) { animation: fadeUp .5s .3s ease both; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 640px) {
+  .book-grid { grid-template-columns: 1fr; }
+  .hero { padding: 60px 20px 48px; }
+  .books { padding: 48px 20px; }
+  .guarantee { padding: 48px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">Guías para Latinos · EE.UU.</div>
+  <a href="#libros" class="header-cta">Ver libros</a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">Disponible en Amazon Kindle</div>
+  <h1>La información que<br><em>nadie te dio</em><br>cuando llegaste.</h1>
+  <p class="hero-sub">Tres guías completas en español para latinos en Estados Unidos — LLC, derechos del inmigrante y crédito americano. Sin SSN. Sin abogado.</p>
+  <div class="hero-pills">
+    <span class="pill pill-g"><span class="dot"></span>En español</span>
+    <span class="pill pill-a"><span class="dot"></span>Sin SSN necesario</span>
+    <span class="pill pill-r"><span class="dot"></span>DACA · TPS · Indocumentado</span>
+    <span class="pill pill-a"><span class="dot"></span>Menos de $10 cada uno</span>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- BOOKS -->
+<section class="books" id="libros">
+  <div class="books-header">
+    <div class="section-label">Catálogo completo</div>
+    <h2>Todo lo que necesitas saber,<br>en un solo lugar.</h2>
+  </div>
+
+  <div class="book-grid">
+
+    <!-- LIBRO 1 — DERECHOS -->
+    <div class="book-card red">
+      <div class="book-cover">
+        <div class="cover-spine"></div>
+        <div class="cover-face red-bg">
+          <div class="cover-light-red"></div>
+          <span class="cover-tag">Guía · Latinos EE.UU.</span>
+          <div class="cover-title-block">
+            <div class="cover-sub-word">Guía de</div>
+            <div class="cover-hero-word red-text">Derechos</div>
+            <div class="cover-accent-line">del Inmigrante</div>
+          </div>
+          <div class="cover-bottom-strip red"></div>
+        </div>
+      </div>
+      <div class="book-number red">Libro 01 — Protección</div>
+      <div class="book-title">Guía de Derechos del Inmigrante</div>
+      <div class="book-desc">Lo que puedes decir y hacer cuando el ICE toca tu puerta. Tus derechos constitucionales — aunque no tengas papeles.</div>
+      <ul class="bullets">
+        <li>
+          <span class="bullet-icon red">✓</span>
+          <span>Protocolo exacto si el ICE llega — qué decir, qué no firmar, cómo proteger tu hogar</span>
+        </li>
+        <li>
+          <span class="bullet-icon red">✓</span>
+          <span>Plan de emergencia familiar para tus hijos americanos si te detienen</span>
+        </li>
+        <li>
+          <span class="bullet-icon red">✓</span>
+          <span>Las 5 frases legales que te protegen — incluyendo la Quinta Enmienda</span>
+        </li>
+      </ul>
+      <a href="https://www.amazon.com/GU%C3%8DA-DERECHOS-DEL-INMIGRANTE-Protegerte-ebook/dp/B0GRD1YWLL/ref=sr_1_1?dib=eyJ2IjoiMSJ9.sRo-l39CIik--HA0D36aDz9NpZZ4arMUjhwKUPDIgb0fgIBYGdD85rEDI08MpF7Omi5VtWVhUWCwLxHm1qmxUOuRVo_arCht5_ivDxss_TE.h4ZGrlaG5ZERt3psornLk-PNPNF1J4Nd_7Khvp23Hhw&dib_tag=se&qid=1776768660&refinements=p_27%3AJeane+Silva+Souza&s=digital-text&sr=1-1&text=Jeane+Silva+Souza" target="_blank" rel="noopener" class="btn-kindle red">
+        Leer en Kindle
+        <span class="btn-sub">Amazon · En español · Menos de $10</span>
+      </a>
+    </div>
+
+    <!-- LIBRO 2 — LLC -->
+    <div class="book-card green">
+      <div class="book-cover">
+        <div class="cover-spine"></div>
+        <div class="cover-face green-bg">
+          <div class="cover-light-green"></div>
+          <span class="cover-tag">Guía · Negocios EE.UU.</span>
+          <div class="cover-title-block">
+            <div class="cover-sub-word">Abre Tu</div>
+            <div class="cover-hero-word green-text">LLC</div>
+            <div class="cover-accent-line">Sin SSN · Sin Abogado</div>
+          </div>
+          <div class="cover-bottom-strip green"></div>
+        </div>
+      </div>
+      <div class="book-number green">Libro 02 — Empresa</div>
+      <div class="book-title">Abre Tu LLC</div>
+      <div class="book-desc">Del registro al primer contrato en 10 días — sin SSN, sin abogado, sin salir de casa. Para cualquier latino que presta servicios en EE.UU.</div>
+      <ul class="bullets">
+        <li>
+          <span class="bullet-icon green">✓</span>
+          <span>Cómo obtener el EIN por teléfono en 20 minutos sin número americano</span>
+        </li>
+        <li>
+          <span class="bullet-icon green">✓</span>
+          <span>Los bancos que abren cuenta business para latinos sin SSN (Mercury, Relay)</span>
+        </li>
+        <li>
+          <span class="bullet-icon green">✓</span>
+          <span>Contratos, invoices y W-9 — nunca más perder un cliente por falta de estructura</span>
+        </li>
+      </ul>
+      <a href="https://www.amazon.com/ABRA-SUA-LLC-Brasileiro-Portuguese-ebook/dp/B0GS91L67Z/ref=sr_1_5?dib=eyJ2IjoiMSJ9.sRo-l39CIik--HA0D36aDz9NpZZ4arMUjhwKUPDIgb0fgIBYGdD85rEDI08MpF7Omi5VtWVhUWCwLxHm1qmxUOuRVo_arCht5_ivDxss_TE.h4ZGrlaG5ZERt3psornLk-PNPNF1J4Nd_7Khvp23Hhw&dib_tag=se&qid=1776768787&refinements=p_27%3AJeane++Silva+de+Souza&s=digital-text&sr=1-5&text=Jeane++Silva+de+Souza" target="_blank" rel="noopener" class="btn-kindle green">
+        Leer en Kindle
+        <span class="btn-sub">Amazon · En español · Menos de $10</span>
+      </a>
+    </div>
+
+    <!-- LIBRO 3 — CRÉDITO -->
+    <div class="book-card amber">
+      <div class="book-cover">
+        <div class="cover-spine"></div>
+        <div class="cover-face amber-bg">
+          <div class="cover-light-amber"></div>
+          <span class="cover-tag">Guía · Finanzas EE.UU.</span>
+          <div class="cover-title-block">
+            <div class="cover-sub-word">De Cero al</div>
+            <div class="cover-hero-word gold-text">Crédito</div>
+            <div class="cover-accent-line">Americano</div>
+          </div>
+          <div class="cover-bottom-strip amber"></div>
+        </div>
+      </div>
+      <div class="book-number amber">Libro 03 — Finanzas</div>
+      <div class="book-title">De Cero al Crédito Americano</div>
+      <div class="book-desc">El sistema de crédito americano no fue diseñado para explicarse solo. Esta guía sí. Construye tu historial desde cero — con ITIN o SSN.</div>
+      <ul class="bullets">
+        <li>
+          <span class="bullet-icon amber">✓</span>
+          <span>Secured card con $200 + ITIN = historial real en 90 días</span>
+        </li>
+        <li>
+          <span class="bullet-icon amber">✓</span>
+          <span>Cómo pasar de 0 a más de 680 puntos en 6 meses con pasos concretos</span>
+        </li>
+        <li>
+          <span class="bullet-icon amber">✓</span>
+          <span>Los 5 errores que destruyen el crédito latino — y cómo evitar cada uno</span>
+        </li>
+      </ul>
+      <a href="https://www.amazon.com/GU%C3%8DA-DERECHOS-DEL-INMIGRANTE-Protegerte-ebook/dp/B0GRD1YWLL/ref=sr_1_1?dib=eyJ2IjoiMSJ9.sRo-l39CIik--HA0D36aDz9NpZZ4arMUjhwKUPDIgb0fgIBYGdD85rEDI08MpF7Omi5VtWVhUWCwLxHm1qmxUOuRVo_arCht5_ivDxss_TE.h4ZGrlaG5ZERt3psornLk-PNPNF1J4Nd_7Khvp23Hhw&dib_tag=se&qid=1776770852&refinements=p_27%3AJeane++Silva+de+Souza&s=digital-text&sr=1-1&text=Jeane++Silva+de+Souza" target="_blank" rel="noopener" class="btn-kindle amber">
+        Leer en Kindle
+        <span class="btn-sub">Amazon · En español · Menos de $10</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <span class="trust-val">3</span>
+      <span class="trust-lbl">Guías completas en español</span>
+    </div>
+    <div class="trust-item">
+      <span class="trust-val">63M+</span>
+      <span class="trust-lbl">Latinos en EE.UU.</span>
+    </div>
+    <div class="trust-item">
+      <span class="trust-val">$0</span>
+      <span class="trust-lbl">Competencia directa en KDP</span>
+    </div>
+    <div class="trust-item">
+      <span class="trust-val">&lt;$10</span>
+      <span class="trust-lbl">Cada guía en Kindle</span>
+    </div>
+  </div>
+</div>
+
+<!-- GUARANTEE -->
+<section class="guarantee">
+  <h2>Información real.<br>No opiniones. No YouTube.</h2>
+  <p>Cada guía está basada en leyes reales, procesos oficiales del IRS y la Constitución de EE.UU. — verificadas y actualizadas para 2026. Escritas en español, para la realidad del inmigrante latino, sin palabras de abogado.</p>
+  <div class="guarantee-badges">
+    <span class="gbadge"><span class="gbadge-dot"></span>Ley real verificada</span>
+    <span class="gbadge"><span class="gbadge-dot"></span>Actualizado 2026</span>
+    <span class="gbadge"><span class="gbadge-dot"></span>Aplica DACA y TPS</span>
+    <span class="gbadge"><span class="gbadge-dot"></span>Sin SSN necesario</span>
+    <span class="gbadge"><span class="gbadge-dot"></span>Amazon Kindle</span>
+  </div>
+</section>
+
+<footer>
+  <p>Guías para Latinos en EE.UU. · Disponibles en Amazon Kindle · En español</p>
+</footer>
+
+</body>
+</html>
